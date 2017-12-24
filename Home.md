@@ -1,3 +1,3 @@
 Welcome to the FirstRepo wiki!
 
-1. Kolhapur anda curry
+1. First page
